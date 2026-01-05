@@ -1,0 +1,9 @@
+*.txt
+*.vdf
+
+360controller.cfg
+ai.cfg
+config_default.cfg
+config.cfg
+game.cfg
+skill1.cfg
